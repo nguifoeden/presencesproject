@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Presences</string>
+    <string name="title_home">Gestion des Présences</string>
+    <string name="subtitle_home">Suivi des absences</string>
+    <string name="btn_start">Commencer</string>
+    <string name="desc_logo">Logo de l\'application</string>
+
+    <!-- Login Strings -->
+    <string name="title_login">Connexion</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Mot de passe</string>
+    <string name="btn_login">Se connecter</string>
+    <string name="text_forgot_password">Mot de passe oublié ?</string>
+    <string name="text_no_account">Pas de compte ? </string>
+    <string name="text_signup">S\'inscrire</string>
+    <string name="title_signup">Inscription</string>
+    <string name="btn_signup">Créer un compte</string>
+</resources>
